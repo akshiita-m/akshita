@@ -1,0 +1,11 @@
+/* Fonts stored with the app so it works without internet (Noto Sans, Noto Sans Devanagari, Noto Sans Gurmukhi, Roboto Mono; SIL Open Font License). */
+@font-face { font-family: "Noto Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("noto-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("noto-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans"; font-weight: 700; font-style: normal; font-display: swap; src: url("noto-sans-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans Devanagari"; font-weight: 400; font-style: normal; font-display: swap; src: url("noto-sans-devanagari-devanagari-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans Devanagari"; font-weight: 600; font-style: normal; font-display: swap; src: url("noto-sans-devanagari-devanagari-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans Devanagari"; font-weight: 700; font-style: normal; font-display: swap; src: url("noto-sans-devanagari-devanagari-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans Gurmukhi"; font-weight: 400; font-style: normal; font-display: swap; src: url("noto-sans-gurmukhi-gurmukhi-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans Gurmukhi"; font-weight: 600; font-style: normal; font-display: swap; src: url("noto-sans-gurmukhi-gurmukhi-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans Gurmukhi"; font-weight: 700; font-style: normal; font-display: swap; src: url("noto-sans-gurmukhi-gurmukhi-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Roboto Mono"; font-weight: 500; font-style: normal; font-display: swap; src: url("roboto-mono-latin-500-normal.woff2") format("woff2"); }
