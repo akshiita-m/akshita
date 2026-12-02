@@ -61,3 +61,16 @@ if ("IntersectionObserver" in window && !reduceMotion) {
 } else {
   revealTargets.forEach((element) => element.classList.add("is-visible"));
 }
+
+// A small "say hi" link in the bottom right, hidden once the contact section is on screen.
+const sayHi = document.createElement("a");
+sayHi.className = "say-hi";
+sayHi.href = "https://wa.me/919301995056?text=Hi%20Akshita";
+sayHi.target = "_blank";
+sayHi.rel = "noopener noreferrer";
+sayHi.textContent = "Say hi ↗";
+document.body.append(sayHi);
+const contactSection = document.querySelector("#contact, .experience-contact, .post-end");
+if (contactSection && "IntersectionObserver" in window) {
+  new IntersectionObserver(([entry]) => sayHi.classList.toggle("is-hidden", entry.isIntersecting)).observe(contactSection);
+}
